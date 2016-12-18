@@ -1,4 +1,4 @@
-The Room Prefab is used to quickly create an empty room. It contains everything that you need to spawn an empty room. Basically it is a folder that contains the room's tiling as well as the barriers surrounding the room.
+The Room Prefab is used to quickly create an empty room. A room is defined as a 14 x 10 tile area that is equivalent to the size of the camera's view box. This prefab contains everything that you need to spawn an empty room. Basically it is a folder that contains the room's tiling as well as the barriers surrounding the room. When creating a new room, it should be either 14 tiles away horizontally and 10 tiles away vertically from the adjacent rooms.
 
 There are a series of sub folders inside the room prefab as well. Here is what each of them are:
 - North/South/West/EastBarriers: These store all the barriers. They are arranged in order from either left to right or top to bottom.
