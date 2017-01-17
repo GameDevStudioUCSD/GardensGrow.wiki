@@ -5,3 +5,5 @@ To learn more about the game please check out our [Gameplay Page](https://github
 To access the development's documentation please checkout our [Prefabs Page](https://github.com/GameDevStudioUCSD/GardensGrow/wiki/Prefabs)
 
 To see the artists' work queue click [here](https://docs.google.com/spreadsheets/d/1IleSy0bXOlzeWxphUrlOuFzGZz3F5h55zUCr_p2Uhe8/edit#gid=0).
+
+[CSE 198 10 Week Plan](https://docs.google.com/document/d/1RvlDapGWUqmNdtpfIqTvvuapU13BdTXJV5tnOA6pgWg/edit?usp=sharing)
