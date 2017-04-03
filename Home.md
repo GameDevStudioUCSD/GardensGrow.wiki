@@ -11,3 +11,5 @@ To access the development's documentation please checkout our [Prefabs Page](htt
 [CSE 198 10 Week Plan](https://docs.google.com/document/d/1RvlDapGWUqmNdtpfIqTvvuapU13BdTXJV5tnOA6pgWg/edit?usp=sharing)
 
 [Test Plan](https://docs.google.com/spreadsheets/d/1MzZBpIMhqp5Wl0kVJ40ssKk6MseqqseI-6xJ8zG1MTU/edit?usp=sharing)
+
+[Tasks Dependencies](https://docs.google.com/presentation/d/1vt-2pvreTd99vlgp1d42vCUdzYBYApj00DqcA267Qmc/edit?usp=sharing)
