@@ -6,7 +6,7 @@ To access the development's documentation please checkout our [Prefabs Page](htt
 
 [Artists' Queue](https://docs.google.com/spreadsheets/d/1IleSy0bXOlzeWxphUrlOuFzGZz3F5h55zUCr_p2Uhe8/edit#gid=0)
 
-[Bug Queue](https://docs.google.com/spreadsheets/d/1PAIVPJDcbof9HiN29agAk9aVZbxI7FwaMoF-r3zgLHM/edit#gid=45424832)
+[Bug Queue](https://docs.google.com/spreadsheets/d/1PAIVPJDcbof9HiN29agAk9aVZbxI7FwaMoF-r3zgLHM/edit?usp=sharing)
 
 [Sound Queue](https://docs.google.com/spreadsheets/d/1UPAm2hcSSOiuZ0sBcdORmQK8HbIC83ZJj_XffrP573c/edit#gid=0)
 
